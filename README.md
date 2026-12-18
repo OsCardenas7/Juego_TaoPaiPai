@@ -94,9 +94,23 @@ Juego_TaoPaiPai/
 └── README.md
 ```
 
-## 👨‍💻 Participación en el proyecto
+## 🧩 Origen y desarrollo del proyecto
 
-Proyecto basado en un desarrollo compartido, sobre el cual se realizaron modificaciones, mejoras y ajustes para completar y ampliar su funcionamiento.
+Este proyecto surgió a partir de una animación compartida en la comunidad de Discord **Píldoras de Programación**.
+
+Mi participación consistió en transformar el recurso animado inicial en un videojuego arcade funcional, desarrollando e integrando las mecánicas necesarias para convertirlo en una experiencia interactiva.
+
+Entre las funcionalidades incorporadas se encuentran:
+
+- Control y movimiento del personaje.
+- Generación de obstáculos.
+- Detección de colisiones.
+- Sistema de puntuación.
+- Dificultad progresiva.
+- Estados de juego: inicio, pausa, victoria y derrota.
+- Integración de elementos gráficos y sonido.
+
+El proyecto representa un ejercicio práctico de desarrollo de videojuegos, reutilización de recursos y construcción de funcionalidades sobre una base existente.
 
 ## Autor
 
