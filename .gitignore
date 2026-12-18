@@ -1,0 +1,15 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+
+# Configuracion local
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.log
